@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR1e0115/WYG/v1/juan/3
+seq: 3
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1e0115_WYG_003-1a, image: WYG0181/WYG0181-0032c.png}
+body:
+  text: 春秋識小録卷三上元程廷祚撰春秋職官考略下晉軍政始末表春秋識小録卷三
+  hash: sha256:a7c46ab40e1d8a05706cb92d458915a56607584f4020c7c5720ad1ccac4a7e8c
+metadata:
+  title: 春秋識小錄
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:17:38.222484'
+  source:
+    repository: kanripo
+    path: KR1e0115/KR1e0115_003.txt
+hash: sha256:c2c706acc03d1ede8dc249d161b543f1fd715dfddc4872cfff7b8daa4304d42b
